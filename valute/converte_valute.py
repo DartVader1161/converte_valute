@@ -2,7 +2,7 @@ import telebot
 import requests
 from telebot import types
 
-bot = telebot.TeleBot("7095931196:AAFWpBvcQeZh_PhuEGEUlDvVTdEjrL7R77Y")
+bot = telebot.TeleBot("*****")
 
 
 def convert(amount, from_valute, to_valute):
