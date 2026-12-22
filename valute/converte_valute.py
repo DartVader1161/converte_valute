@@ -206,7 +206,7 @@ def finish_convert(message, valute_1, valute_2):
 
     result = convert(total_amount, valute_1, valute_2)
     bot.send_message(message.chat.id,f"Перевод: {total_amount} {valute_1} = {result} {valute_2}\n"
-    "🪙 Спасибо, что пользуетесь услугами Дартика :) 🪙123123123")
+    "🪙 Спасибо, что пользуетесь услугами Дартика :) 🪙")
 
 
 print("Бот запущен! Готов к работе (cmd)")
